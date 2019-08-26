@@ -8,5 +8,6 @@
 |3|Ganesh A Kumbhar|
 |4|Arvind|
 
-[Model of Vending Machine](https://www.candymachines.com/images/bulk_vending_machines/snack_soda_vending_machines/refrigerated-snack-and-soda-vending-machine.jpg)
+Model of Vending Machine
+![Model of Vending Machine](https://raw.githubusercontent.com/B-division-2019-2020-odd/Repo-13/master/refrigerated-snack-and-soda-vending-machine.jpg)
 
