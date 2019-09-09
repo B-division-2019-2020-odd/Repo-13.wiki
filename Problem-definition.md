@@ -1,4 +1,4 @@
-Rank the objectives in order of decreasing value of importance and the list is
+## Rank the objectives in order of decreasing value of importance and the list is
 
 
 1.the machine should vend areca nuts & spices
@@ -7,13 +7,17 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 3.the machine should be easy to use
 
-Problem definition version 1.1
+## Problem definition version 1.1
 Manufacturing  a vending machine with ability to vend areca with & spices.as automatic as possible,user friendly.should weightless for easy portability at as low budget as possible
 
-1.3Identify constraints 
+## 1.3Identify constraints 
 
 1.budget less than or around 4000
 
 2.weight less than 2-3kg
 
-3.vending machine 3 feet
+3.vending machine dimensions-2*3*3
+
+## Problem definition version 1.2
+
+Making a Vending machine which can vend Areca Nuts and Pepper,is Automatic,user friendly with a compact design and wheight less than 3 kg. should not cost more than 4000/- and should have a proper cuboidal shape of 2*3*3 of l,b and h respectively.
