@@ -34,6 +34,8 @@ Making a Vending machine which can vend Areca Nuts and Pepper,is Automatic,user 
 
 3.Should be able to distinguish between the items.
 
+4.Should detect the presence of bag in which the item should be vended.
+
 ## Problem definition version 1.3
 
 Making a vending machine with ability to bend both areca nuts and spices,user friendly compact design and Should weigh less than 3kg.Should not cost more than rupees 4000/-.The machine should posses a proper cubiodal shape of dimensions 2*3*3.The machine should notify the user item being vended.It should also posses to distinguish the items in it so that proper functioning can take place.
