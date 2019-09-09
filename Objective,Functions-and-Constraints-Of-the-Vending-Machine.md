@@ -1,4 +1,5 @@
 #Objectives 
+
 1)Measuring of quantity by Vending machine
 
 2)Storage of items
@@ -31,4 +32,4 @@
 
 3)Weight of vending machine-4kg
 
-4)Shape of vending machine- Cuboidal 
+4)Shape of vending machine-Cuboidal 
