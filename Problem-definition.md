@@ -5,7 +5,9 @@
 
 2.The machine should be as automatic as possible
 
-3.The machine should be easy to use
+3.The machine should be easy to use.
+
+4.Fast Processing.
 
 ## Problem definition version 1.1
 Manufacturing  a vending machine with ability to vend areca with & spices.as automatic as possible,user friendly.should weightless for easy portability at as low budget as possible
@@ -14,19 +16,23 @@ Manufacturing  a vending machine with ability to vend areca with & spices.as aut
 
 1.budget less than or around 4000
 
-2.weight less than 2-3kg
+2.weight less than 2-3kg.
 
-3.vending machine dimensions-2*3*3
+3.vending machine dimensions-2 * 3 * 3 feet.
+
+4.The machine should be able to vend the item in less than 40 seconds.
 
 ## Problem definition version 1.2
 
-Making a Vending machine which can vend Areca Nuts and Pepper,is Automatic,user friendly with a compact design and wheight less than 3 kg. should not cost more than 4000/- and should have a proper cuboidal shape of 2*3*3 of l,b and h respectively.
+Making a Vending machine which can vend Areca Nuts and Pepper,is Automatic,user friendly with a compact design and wheight less than 3 kg. should not cost more than 4000/- and should have a proper cuboidal shape of 2 * 3 * 3 of l,b and h respectively.
 
 ## 1.3 Establish functions
 
-1.The machine should notify the user about item being verified.
+1.The machine should vend both Areca Nuts and Pepper according to the requirement of the user.
 
-2.Should be able to distinguish between the items.
+2.The machine should notify the user about item being vended.
+
+3.Should be able to distinguish between the items.
 
 ## Problem definition version 1.3
 
