@@ -12,7 +12,6 @@ The DIY projects which we have gone through are
 * [Popcorn Vending Machine](https://www.youtube.com/watch?v=8DPvA7Pgc8o)
 * [Snacks Vending Machine](https://www.youtube.com/watch?v=GmhbhXUNc6o)
 # Components used in Our Project:
-1)![Arduino Mega2560](https://www.google.com/search?q=arduino+mega+2560&client=firefox-b-d&sxsrf=ACYBGNTa9R_jX7QWHfqu6LJxxvrtdaOm1A:1567834250077&source=lnms&tbm=isch&sa=X&ved=0ahUKEwi7pqvc_b3kAhUC4o8KHT9aAM4Q_AUIEigB&biw=1366&bih=654#imgrc=HMQJzvITtKRSvM:)
 1)Arduino Mega 2560
 
 2)IR sensor 
