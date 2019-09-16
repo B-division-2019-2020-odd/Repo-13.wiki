@@ -5,8 +5,8 @@
 |Token|SYSTEM|Item|
 |Item Code|  |Display|
 
-## USER AUTHENTICATION and SYSTEM BEHAVIOUR 
-|Sl.No.|USER|SYTEM|
+## USER ACTION and SYSTEM BEHAVIOUR 
+|Sl.No.|USER|SYsTEM|
 |--|--|--|
 |1.|Entering the Product code|Identifying the product code|
 |2.|Paying the number of tokens required|Accepting and Verifying the number of tokens|
@@ -26,6 +26,6 @@
 
 6.Display the item being provide.
 
-7.Provinding the correct item.
+7.Providing the correct item.
 
 8.Notifies the user about item being provided.
