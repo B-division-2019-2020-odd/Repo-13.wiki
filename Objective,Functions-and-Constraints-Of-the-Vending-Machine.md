@@ -1,4 +1,4 @@
-#Objectives 
+## Objectives 
 
 1)Measuring of quantity by Vending machine
 
@@ -12,7 +12,7 @@
 
 6)Hygienic
 
-#Functions
+## Functions
 
 1)Items to be Vended by the Machine- Areca Nuts and Pepper
 
@@ -24,7 +24,7 @@
 
 5)Detect the presence of the plastic cover and the pour fixed quantity into it.
 
-#Constraints
+## Constraints
 
 1)Budget-4000
 
