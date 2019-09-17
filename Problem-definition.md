@@ -86,6 +86,16 @@ Making a vending machine with ability to bend both areca nuts and spices,user fr
 
 -yes
 
+# PCC Chart
+
+|Objectives|Portable|User friendly|Automatic|Hygienic|Score|
+|--|--|--|--|--|--|
+|Portable|-|1|0|0|1|
+|User friendly|0|-|1|1|2|
+|Automatic|1|0|-|1|2|
+|Hygiene|1|0|0|-|1|
+
+
 12)In what method should the items be vended by the machine?
 
 -loose not packed
