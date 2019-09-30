@@ -14,6 +14,6 @@
 |User Friendly|+|Datum|++|
 |Vend Areca Nuts and pepper|+|Datum|+|
 |Fast Processing|-|Datum|+|
-|+Score|17|Datum|38|
-|-Score|-11|Datum|0|
-|Total|6|Datum|38|
+|+Score|17|0|38|
+|-Score|-11|0|0|
+|Total|6|0|38|
