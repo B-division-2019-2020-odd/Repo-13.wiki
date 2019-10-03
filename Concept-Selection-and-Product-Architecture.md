@@ -25,4 +25,7 @@
 ||User Friendly|8|conveyor belt is used and is very easy|
 ||Vend Areca Nuts and pepper|9|It has the ability to vend proper quantity of arecanut and pepper|
 ||Fast Processing|-6|It has long processing which requires lot of time|
-|Design Idea No.2|objective|Score|Justification|
+|2|Automatic|7|No manual workdone|
+||portability|0|Machine is small|
+||User friendly|16|The machine is metallic|
+||Vend Areca Nuts and pepper
