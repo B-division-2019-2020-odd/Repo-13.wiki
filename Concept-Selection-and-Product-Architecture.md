@@ -17,3 +17,12 @@
 |+Score|17|0|38|
 |-Score|-11|0|0|
 |Total|6|0|38|
+# Justification
+|Design Idea No.1|Objective|Score|Justification|
+|--|--|--|--|
+|1|Automatic|0|It has the same functionality when compared to the datum|
+||Portability|-5|It is very big|
+||User Friendly|8|conveyor belt is used and is very easy|
+||Vend Areca Nuts and pepper|9|It has the ability to vend proper quantity of arecanut and pepper|
+||Fast Processing|-6|It has long processing which requires lot of time|
+|Design Idea No.2|objective|Score|Justification|
