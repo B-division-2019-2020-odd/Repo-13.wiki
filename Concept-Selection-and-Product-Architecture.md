@@ -55,3 +55,9 @@
 -The Tokens required for the Selected Product.
 
 -Display the Item Being Vended and Indicate through Beeping.
+# System Interaction
+|Interaction|Token|Processor|DC Motor|LCD Display|
+|--|--|--|--|--|
+|Energy Interaction|Yes|Yes|Yes|Yes|
+|Data Interaction|No|Yes|Yes|Yes|
+|Material Interaction|Yes|No|Yes|No|
