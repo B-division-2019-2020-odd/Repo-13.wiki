@@ -29,3 +29,7 @@
 7.Providing the correct item.
 
 8.Notifies the user about item being provided.
+
+# Functional Tree
+
+![Functional Tree](![Screenshot (11)](https://user-images.githubusercontent.com/54411582/66197521-2cb5e580-e6b8-11e9-8504-faed8f744ca8.png))
