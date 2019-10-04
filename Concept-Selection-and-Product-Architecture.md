@@ -6,6 +6,10 @@
 |User Friendly|8|
 |Vend Areca Nuts and Pepper|9|
 |Fast Processing|6|
+
+# Selected Design
+
+![Selected Design](![WhatsApp Image 2019-10-04 at 14 16 17](https://user-images.githubusercontent.com/54411582/66196697-9d5c0280-e6b6-11e9-8856-d69368b8fccd.jpeg))
 # Pugh Chart
 |Objectives|Design Idea 1|Design Idea 2|Design Idea 3|
 |--|--|--|--|
