@@ -56,8 +56,27 @@
 
 -Display the Item Being Vended and Indicate through Beeping.
 # System Interaction
+
+Input 
+
 |Interaction|Token|Processor|DC Motor|LCD Display|
 |--|--|--|--|--|
-|Energy Interaction|Yes|Yes|Yes|Yes|
-|Data Interaction|No|Yes|Yes|Yes|
+|Energy Interaction|Yes|Yes|Yes|No|
+|Data Interaction|No|Yes|No|Yes|
+|Material Interaction|Yes|No|No|No|
+
+Storage 
+
+|Interaction|Token|Processor|DC Motor|LCD Display|
+|--|--|--|--|--|
+|Energy Interaction|No|Yes|Yes|No|
+|Data Interaction|No|Yes|Yes|No|
 |Material Interaction|Yes|No|Yes|No|
+
+Output
+
+|Interaction|Token|Processor|DC Motor|LCD Display|
+|--|--|--|--|--|
+|Energy Interaction|No|Yes|Yes|Yes|
+|Data Interaction|No|Yes|No|Yes|
+|Material Interaction|No|No|Yes|No|
