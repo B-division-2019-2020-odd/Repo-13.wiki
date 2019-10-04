@@ -64,7 +64,7 @@ Making a vending machine with ability to bend both areca nuts and spices,user fr
 
 6)size of vending machine?
 
--2*3*3 feet
+-2 * 3 * 3 feet
 
 7)Hygiene?
 
@@ -121,7 +121,7 @@ Making a vending machine with ability to bend both areca nuts and spices,user fr
 
 1)Items to be Vended by the Machine- Areca Nuts and Pepper
 
-2)Detecting all type of currency
+2)Detect and validate Tokens
  
 3)Notify the user of the item being vended
 
