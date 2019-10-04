@@ -35,3 +35,23 @@
 || User friendly|8|
 ||Vend Areca nuts and pepper|9|It has the ability to vend proper quantity of arecanut and pepper|
 ||Fast processing|6|It takes little amount of time for dispensing the product|
+
+# List of Subsystems
+
+1.Input
+
+-Accepting the Product Code Provided By the User.
+
+-Validating the Product Code.
+
+2. Dispensing the Item
+
+-Function of the DC Motor.
+
+-Product is being vended.
+
+3.Display
+
+-The Tokens required for the Selected Product.
+
+-Display the Item Being Vended and Indicate through Beeping.
