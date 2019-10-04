@@ -111,5 +111,6 @@
 3)The Machine Dispenses the required Product.
 
 
-![Clustering](![Clustering](https://user-images.githubusercontent.com/54411582/66229310-344cad00-e6ff-11e9-8319-20f2326b83dc.png))
+
+
 
