@@ -57,26 +57,39 @@
 -Display the Item Being Vended and Indicate through Beeping.
 # System Interaction
 
-Input 
+## Input 
 
-|Interaction|Token|Processor|DC Motor|LCD Display|
-|--|--|--|--|--|
-|Energy Interaction|Yes|Yes|Yes|No|
-|Data Interaction|No|Yes|No|Yes|
-|Material Interaction|Yes|No|No|No|
+|Interaction|Storage|Display|
+|--|--|--|
+|Energy Interaction|Yes|Yes|
+|Data Interaction|Yes|Yes|
+|Material Interaction|Yes|No|
 
-Storage 
+## JUSTIFICATION
 
-|Interaction|Token|Processor|DC Motor|LCD Display|
-|--|--|--|--|--|
-|Energy Interaction|No|Yes|Yes|No|
-|Data Interaction|No|Yes|Yes|No|
-|Material Interaction|Yes|No|Yes|No|
+As the User Selects the Product Code the system validates it and displays the tokens required for that Product.
+The User provides the required tokens which the Machine validates. 
 
-Output
+## Storage 
 
-|Interaction|Token|Processor|DC Motor|LCD Display|
-|--|--|--|--|--|
-|Energy Interaction|No|Yes|Yes|Yes|
-|Data Interaction|No|Yes|No|Yes|
-|Material Interaction|No|No|Yes|No|
+|Interaction|Input|Display|
+|--|--|--|
+|Energy Interaction|Yes|No|
+|Data Interaction|Yes|No|
+|Material Interaction|Yes|Yes|
+
+## Justification
+
+After the validation of tokens the Machine starts the process of dispensing the item which involves the rotation of the DC Motor and the product is being dispensed.
+
+## Display
+
+|Interaction|Input|Storage|
+|--|--|--|
+|Energy Interaction|Yes|Yes|
+|Data Interaction|Yes|No|
+|Material Interaction|Yes|Yes|
+
+## Justification
+
+After the Product is Dispensed the Machine displays the product dispensed and the user is being notified by a beep sound
