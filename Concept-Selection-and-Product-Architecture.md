@@ -115,5 +115,7 @@
 ![Component Hirarchy](![Component Hirarchy](https://user-images.githubusercontent.com/54411582/66231318-db334800-e703-11e9-84fd-0be2378360df.png))
 
 
+# Clustering of Sub-Functions
 
+![Clustering](![Clustering](https://user-images.githubusercontent.com/54411582/66231327-e1c1bf80-e703-11e9-8651-03023f2ad1ec.png))
 
