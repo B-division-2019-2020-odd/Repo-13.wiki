@@ -110,6 +110,9 @@
 
 3)The Machine Dispenses the required Product.
 
+# Component Hierarchy 
+
+![Component Hirarchy](![Component Hirarchy](https://user-images.githubusercontent.com/54411582/66231318-db334800-e703-11e9-84fd-0be2378360df.png))
 
 
 
