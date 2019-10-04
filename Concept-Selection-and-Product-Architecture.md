@@ -71,8 +71,11 @@
 
 ## JUSTIFICATION
 
-As the User Selects the Product Code the system validates it and displays the tokens required for that Product.
-The User provides the required tokens which the Machine validates. 
+1)The Electricity is being Provided to the Processor and the LCD Display
+
+2)The Information about the required item is being given the user is being transmitted to the Processor.
+
+3)The Required tokens and the Product selected is Shown.
 
 ## Storage 
 
@@ -82,18 +85,27 @@ The User provides the required tokens which the Machine validates.
 |Data Interaction|Yes|No|
 |Material Interaction|Yes|Yes|
 
+
 ## Justification
 
-After the validation of tokens the Machine starts the process of dispensing the item which involves the rotation of the DC Motor and the product is being dispensed.
+1)As the Token Provided by the User get being collected in a Storage box of Tokens.
+
+2)The Selected Product is being vended.
+
+3)The Product being vended is being displayed.
 
 ## Display
 
 |Interaction|Input|Storage|
 |--|--|--|
-|Energy Interaction|Yes|Yes|
-|Data Interaction|Yes|No|
-|Material Interaction|Yes|Yes|
+|Energy Interaction|No|Yes|
+|Data Interaction|Yes|Yes|
+|Material Interaction|No|Yes|
 
 ## Justification
 
-After the Product is Dispensed the Machine displays the product dispensed and the user is being notified by a beep sound
+1)The product vended is notified.
+
+2)The Completion of the vending process is Displayed.
+
+3)The Machine Dispenses the required Product.
