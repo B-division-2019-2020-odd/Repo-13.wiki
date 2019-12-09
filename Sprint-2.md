@@ -52,3 +52,9 @@ void loop() {
 ## Image
 
 ![](https://raw.githubusercontent.com/B-division-2019-2020-odd/Repo-13/master/Sprint%2001.jpeg)
+
+## Functionality Test Plan:
+
+|Functions|Planned Inputs|Test Procedure|Expected Output|Pass/Fail|
+|--|--|--|--|--|
+|IR Sensor|Token|Using digitalRead() and if else cases in program|if(S1==0) print Token else print No Token|Pass| 
