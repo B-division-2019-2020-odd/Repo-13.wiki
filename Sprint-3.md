@@ -111,3 +111,12 @@ void loop()
 }
 ## Image
 
+![](https://raw.githubusercontent.com/B-division-2019-2020-odd/Repo-13/master/Display.jpeg)
+
+# Sprint 1 Testing Phase
+
+## Functionality Test Report:
+
+|Functions|Planned Inputs|Test Procedure|Expected Output|Pass/Fail|
+|--|--|--|--|--|
+|16*2 LCD|Main Switch On|Using Liquid Crystal header file,and Using lcd.print() and lcd.clear() in program|Displaying the Text Required|Pass|
