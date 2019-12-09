@@ -11,3 +11,7 @@
 ## Display Circuit Diagram
 
 ![](https://raw.githubusercontent.com/B-division-2019-2020-odd/Repo-13/master/LCD%20Circuit%20diagram.png)
+
+## Full System Circuit Diagram
+
+![](https://raw.githubusercontent.com/B-division-2019-2020-odd/Repo-13/master/Full%20System%20Integration.png)
