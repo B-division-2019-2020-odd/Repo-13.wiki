@@ -1,4 +1,7 @@
 ## Flow Charts
 
- ## Flow chart 1:
+ ## Input flow chart:
 
+![](https://github.com/B-division-2019-2020-odd/Repo-13/blob/master/flow%20chart%201%20m.png?raw=true)
+
+##
