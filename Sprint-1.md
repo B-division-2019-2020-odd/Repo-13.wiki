@@ -1,4 +1,4 @@
-# subsystem name:dispensing mechanism
+# Subsystem name:dispensing mechanism
 
 ## Fabrication plan
 
@@ -89,6 +89,8 @@ void loop() {
 
 ![](https://github.com/B-division-2019-2020-odd/Repo-13/blob/master/piston%20mechanism.jpeg?raw=true)
 
-## Functionality plan
+## Functionality Test Report
 
-|Functions|planed inputs|Test procedure|
+|Functions|Planed inputs|Test procedure|Expected Outputs|Pass\fail|
+|--|--|--|--|--|
+|DC Motor|Keypad No's 1 or 2|When IN1=LOW,IN2=HIGH the DC Motor rotates Anticlockwise and when IN1=HIGH and IN2=LOW DC motor rotates Clockwise|if (key==1)  DC Motor 1 Functions elseif(key==2) DC Motor 2 rotates|PASS|
