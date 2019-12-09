@@ -6,9 +6,9 @@ Foam sheet for block formation
 
 L clamps for holding the block
 
-Nylon rod is used as piston
+Nylon rod for Dispensing Mechanism
 
-DC Motor:10 rpm DC motor is used 
+10 rpm DC motor. 
 
 ## Interaction aspect details
  
@@ -87,3 +87,8 @@ void loop() {
 ## image
 
 
+![](https://github.com/B-division-2019-2020-odd/Repo-13/blob/master/piston%20mechanism.jpeg?raw=true)
+
+## Functionality plan
+
+|Functions|planed inputs|Test procedure|
