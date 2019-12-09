@@ -15,3 +15,5 @@
 
 ## asembeled flow chart
 
+![](https://github.com/B-division-2019-2020-odd/Repo-13/blob/master/assemeled%20flowchart.png?raw=true)
+
