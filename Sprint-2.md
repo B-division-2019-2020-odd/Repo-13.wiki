@@ -1,0 +1,51 @@
+# Sprint 2 Building phase
+
+## Subsystem Name:
+
+INPUT
+
+## Fabrication Plan:
+
+Aluminium C-Channel for the path of token.
+
+IR Sensor
+
+## Interaction Aspect Details:
+
+When the token inserted passes through the channel provided the IR Sensor senses the presence of the token and hence gives the output as token Validated.
+
+## Program:   
+
+void setup()
+
+ {
+ 
+ pinMode(36,INPUT);
+
+   Serial.begin(9600);
+ 
+
+}
+
+void loop() {
+
+  int S1=digitalRead(36);
+
+   if(S1==0)
+ 
+ {
+
+    Serial.println("Token");
+
+  }
+
+  else if (S1==1)
+
+  {
+
+    Serial.println("No Token");
+
+  }
+  
+
+}
