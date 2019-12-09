@@ -16,6 +16,73 @@ when DC motor rotates,wheel attached to it  rotates in anticlockwise direction,a
 
 ## Program 
 
+void setup() {
+
+ pinMode(44,OUTPUT);
+
+ pinMode(42,OUTPUT);
+
+ pinMode(50,OUTPUT);
+
+ pinMode(48,OUTPUT);
+
+ // put your setup code here, to run once:
+
+
+
+ Serial.begin(9600); 
+
+}
+
+
+
+void loop() {    
+
+  digitalWrite(42,HIGH);// put your main code here, to run repeatedly:
+
+  digitalWrite(44,HIGH);
+
+  delay(1000);
+
+  digitalWrite(44,LOW);// put your main code here, to run repeatedly:
+
+  digitalWrite(42,HIGH);
+
+  delay(700);
+
+  digitalWrite(44,HIGH);// put your main code here, to run repeatedly:
+
+  digitalWrite(42,LOW);
+
+  delay(700);
+
+  digitalWrite(44,HIGH);// put your main code here, to run repeatedly:
+
+  digitalWrite(42,HIGH);
+
+  delay(1000);
+
+  delay(400);
+
+  digitalWrite(50,HIGH);
+
+  digitalWrite(48,LOW);
+
+  delay(700);
+
+  digitalWrite(50,LOW);
+
+  digitalWrite(48,HIGH);
+
+  delay(700);
+
+  digitalWrite(50,HIGH);
+
+  digitalWrite(48,HIGH);
+
+  delay(600);
+
+}
 
 ## image
 
